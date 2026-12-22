@@ -1,6 +1,8 @@
 This is the official Pytorch/Pytorch implementation of the papers: <br>
 # SPEANet: Structural Prior Enhanced Attention Network for Parameter-Efficient Remote Sensing Object Detection
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > Wei Lu, Junjie Li, Feifei Sang, Si-Bao Chen* <br>
 > https://arxiv.org/abs/2609.26064
 <!-- [ALGORITHM] -->
